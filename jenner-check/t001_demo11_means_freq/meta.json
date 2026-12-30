@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_demo11_means_freq",
+  "source_file": "UnivariateAnalysisCohortRiskHypertension.sas",
+  "source_blob_sha": "778682742b5271b740651ea32b0076bb450bd378",
+  "source_commit": "b22dadddc960c07aefe6c0270c55810f38141698",
+  "notes": "first half: PROC PRINT / MEANS / SORT / FREQ on Demo11; FILENAME paths redirected to a bundled tab-delimited sample written by the autoexec (12 rows)"
+}

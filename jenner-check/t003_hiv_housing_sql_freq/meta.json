@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hiv_housing_sql_freq",
+  "source_file": "day7_SASSQL.sas",
+  "source_blob_sha": "421dc26b33ed145f650e464fd7eda41dd3d93ab7",
+  "source_commit": "b22dadddc960c07aefe6c0270c55810f38141698",
+  "notes": "PROC IMPORT, PROC SQL and PROC FREQ with OUT=/OUTEXPECT/SPARSE; CSV path redirected to a 40-row sample written by the autoexec"
+}

@@ -1,0 +1,111 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* write the sample CSV the script imports */
+4          filename mk 'dataPracHIVCrop.csv';
+5          data _null_;
+6            file mk;
+7            put 'Gender,viralSupp,housingStatus';
+8            put 'F,No,Unstable';
+9            put 'M,Yes,Homeless';
+10           put 'M,No,Homeless';
+11           put 'M,No,Stable';
+12           put 'F,Yes,Homeless';
+13           put 'F,Yes,Stable';
+14           put 'F,No,Homeless';
+15           put 'M,No,Stable';
+16           put 'M,No,Homeless';
+17           put 'M,No,Unstable';
+18           put 'M,Yes,Stable';
+19           put 'M,No,Homeless';
+20           put 'M,No,Unstable';
+21           put 'M,No,Homeless';
+22           put 'M,No,Unstable';
+23           put 'F,No,Unstable';
+24           put 'F,No,Unstable';
+25           put 'F,Yes,Unstable';
+26           put 'M,Yes,Stable';
+27           put 'F,No,Homeless';
+28           put 'M,Yes,Homeless';
+29           put 'F,No,Homeless';
+30           put 'F,Yes,Stable';
+31           put 'F,Yes,Stable';
+32           put 'M,Yes,Homeless';
+33           put 'M,No,Homeless';
+34           put 'M,Yes,Unstable';
+35           put 'M,Yes,Homeless';
+36           put 'F,Yes,Homeless';
+37           put 'M,No,Stable';
+38           put 'M,No,Stable';
+39           put 'F,No,Stable';
+40           put 'F,Yes,Stable';
+41           put 'M,Yes,Stable';
+42           put 'M,No,Stable';
+43           put 'M,No,Homeless';
+44           put 'F,Yes,Unstable';
+45           put 'M,No,Homeless';
+46           put 'F,Yes,Unstable';
+47           put 'F,Yes,Stable';
+48         run;
+NOTE: Writing to fileref mk (/tmp/work/r_f2d2da113f8a4fef9e9e7f28968d68e2/dataPracHIVCrop.csv)
+
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49         filename mk clear;
+NOTE: Fileref MK has been deassigned.
+50         /* Relationship between housing status and being virally suppressed
+51
+52         /* Import HIV data file */
+53         PROC IMPORT DATAFILE = 'dataPracHIVCrop.csv'
+54          OUT = work.dataHIV3
+55         DBMS = CSV;
+56         RUN;
+40 rows created in WORK.DATAHIV3 from dataPracHIVCrop.csv.
+NOTE: WORK.DATAHIV3 data set was successfully created.
+NOTE: PROCEDURE IMPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         PROC PRINT DATA = dataHIV3;
+59         RUN;
+
+NOTE: There were 40 observations read from the data set WORK.DATAHIV3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         /* SQL ***************************************** SAS */
+62         PROC SQL;
+63         	TITLE "Count of Virally Suppressed Patients by Housing Status";
+64         	SELECT Gender, viralSupp, housingStatus
+65         	FROM dataHIV3
+66         	GROUP BY housingStatus;
+67         QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+68
+69         /* Type of Housing Status Associated with Viral Suppression */
+70         TITLE "VIRAL SUPPRESSION BY HOUSING STATUS TYPE";
+71         PROC FREQ DATA= dataHIV3;
+72         	TABLES
+73         		  viralSupp * housingStatus
+74         		  viralSupp /out=FreqCount outexpect sparse;
+75         RUN;
+NOTE: There were 40 observations read from the data set WORK.DATAHIV3.
+NOTE: The data set WORK.FREQCOUNT has 6 observations and 5 variables.
+NOTE: The data set WORK.FREQCOUNT has 2 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

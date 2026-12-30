@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T04:20:17.467091Z",
+  "_captured_run_id": "r_c6884416080743499903816815135f69",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "WORK.DATAPRACHIVCROP1 data set was successfully created.",
+    "The data set WORK.FREQCOUNT has 4 observations and 5 variables.",
+    "PROCEDURE FREQ used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

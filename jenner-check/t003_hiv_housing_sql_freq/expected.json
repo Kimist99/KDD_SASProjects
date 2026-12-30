@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T04:20:17.463591Z",
+  "_captured_run_id": "r_f2d2da113f8a4fef9e9e7f28968d68e2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "WORK.DATAHIV3 data set was successfully created.",
+    "PROCEDURE SQL used",
+    "The data set WORK.FREQCOUNT has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

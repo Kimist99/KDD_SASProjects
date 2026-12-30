@@ -1,0 +1,418 @@
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     1
+
+                                           Obs    GENDER    AGE    SBP    DBP
+
+                                             1      M        62    121     88
+                                             2      F        65    113    103
+                                             3      M        55    138    100
+                                             4      M        37    165     99
+                                             5      F        50    124     79
+                                             6      M        58    154     65
+                                             7      M        35    110     84
+                                             8      M        42    165    103
+                                             9      F        70    159     90
+                                            10      F        33    151     71
+                                            11      M        33    168     78
+                                            12      F        68    160    105
+                                            13      F        51    169     89
+                                            14      F        59    157    102
+                                            15      M        46    108     82
+                                            16      M        69    146     99
+                                            17      M        70    132    105
+                                            18      F        43    120     69
+                                            19      F        65    166     70
+                                            20      F        29    157     74
+                                            21      M        43    159     91
+                                            22      M        27    110     89
+                                            23      F        60    140     97
+                                            24      M        27    144     65
+                                            25      M        31    109     77
+                                            26      F        43    138     74
+                                            27      M        46    145     88
+                                            28      M        49    153     94
+                                            29      F        66    118    104
+                                            30      F        52    135     84
+                                            31      F        41    143    100
+                                            32      F        25    158    102
+                                            33      F        26    153    104
+                                            34      M        28    147     94
+                                            35      F        68    150    103
+                                            36      F        72    167     66
+                                            37      M        68    107     88
+                                            38      F        65    163     84
+                                            39      F        36    151     76
+                                            40      F        73    152    103
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     2
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                            Input Data Set         DEMO12  
+                                            Random Number Seed     20200102
+                                            Sample Size            17      
+                                            Selection Probability  0.425   
+                                            Sampling Weight        2.352941
+                                            Output Data Set        QUES9   
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SBP
+
+                                                        Moments
+
+                            N                          17    Sum Weights                 17
+                            Mean               141.058824    Sum Observations          2398
+                            Std Deviation      17.5622841    Variance            308.433824
+                            Skewness           -0.0528801    Kurtosis            -1.1423453
+                            Uncorrected SS         343194    Corrected SS        4934.94118
+                            Coeff Variation    12.4503265    Std Error Mean      4.25947956
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     141.0588     Std Deviation           17.56228
+                                 Median   144.0000     Variance               308.43382
+                                 Mode        .         Range                   56.00000
+                                                       Interquartile Range     33.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.11645    Pr > |t|    <.0001
+                                    Sign           M       8.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      76.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           169
+                                                 99%                169
+                                                 95%                169
+                                                 90%                166
+                                                 75% Q3             157
+                                                 50% Median         144
+                                                 25% Q1             124
+                                                 10%                118
+                                                 5%                 113
+                                                 1%                 113
+                                                 0% Min             113
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            113        2          157       10
+                                            118       15          158       16
+                                            120        8          160        4
+                                            121        1          166        9
+                                            124        3          169        5
+
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  DBP
+
+                                                        Moments
+
+                            N                          17    Sum Weights                 17
+                            Mean               88.5294118    Sum Observations          1505
+                            Std Deviation      14.0895247    Variance            198.514706
+                            Skewness            -0.349589    Kurtosis            -1.4234885
+                            Uncorrected SS         136413    Corrected SS        3176.23529
+                            Coeff Variation    15.9150777    Std Error Mean      3.41721168
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     88.52941     Std Deviation           14.08952
+                                 Median   89.00000     Variance               198.51471
+                                 Mode     74.00000     Range                   40.00000
+                                                       Interquartile Range     28.00000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  25.90691    Pr > |t|    <.0001
+                                    Sign           M       8.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      76.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           105
+                                                 99%                105
+                                                 95%                105
+                                                 90%                105
+                                                 75% Q3             102
+                                                 50% Median          89
+                                                 25% Q1              74
+                                                 10%                 69
+                                                 5%                  65
+                                                 1%                  65
+                                                 0% Min              65
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             65       12          102       16
+                                             69        8          103        2
+                                             70        9          104       15
+                                             74       13          105        4
+                                             74       10          105        7
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SBP
+
+                                       Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean              141.05882     132.02913   150.08852
+                                 Std Deviation      17.56228      13.07986    26.72855
+                                 Variance          308.43382     171.08272   714.41531
+
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  DBP
+
+                                       Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean               88.52941      81.28525    95.77358
+                                 Std Deviation      14.08952      10.49345    21.44326
+                                 Variance          198.51471     110.11256   459.81321
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     7
+
+                                           Obs    GENDER    AGE    SBP    DBP
+
+                                             1      M        62    121     88
+                                             2      F        65    113    103
+                                             3      F        50    124     79
+                                             4      F        68    160    105
+                                             5      F        51    169     89
+                                             6      M        69    146     99
+                                             7      M        70    132    105
+                                             8      F        43    120     69
+                                             9      F        65    166     70
+                                            10      F        29    157     74
+                                            11      F        60    140     97
+                                            12      M        27    144     65
+                                            13      F        43    138     74
+                                            14      M        46    145     88
+                                            15      F        66    118    104
+                                            16      F        25    158    102
+                                            17      M        28    147     94
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     8
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SBP
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                  143.125    Sum Observations          5725
+                            Std Deviation      19.4793612    Variance            379.445513
+                            Skewness           -0.6014045    Kurtosis            -0.8946397
+                            Uncorrected SS         834189    Corrected SS         14798.375
+                            Coeff Variation     13.610034    Std Error Mean      3.07995744
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     143.1250     Std Deviation           19.47936
+                                 Median   148.5000     Variance               379.44551
+                                 Mode     110.0000     Range                   62.00000
+                                                       Interquartile Range     30.50000
+
+                         Note: The mode displayed is the smallest of 7 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   46.4698    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         169.0
+                                                 99%              169.0
+                                                 95%              167.5
+                                                 90%              165.5
+                                                 75% Q3           158.5
+                                                 50% Median       148.5
+                                                 25% Q1           128.0
+                                                 10%              110.0
+                                                 5%               108.5
+                                                 1%               107.0
+                                                 0% Min           107.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                            107       40          165        6
+                                            108       39          166        4
+                                            109       38          167        3
+                                            110       37          168        2
+                                            110       36          169        1
+
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     9
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  DBP
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean                    88.45    Sum Observations          3538
+                            Std Deviation      12.9197722    Variance            166.920513
+                            Skewness           -0.3471793    Kurtosis            -1.1596313
+                            Uncorrected SS         319446    Corrected SS            6509.9
+                            Coeff Variation    14.6068651    Std Error Mean      2.04279534
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      88.4500     Std Deviation           12.91977
+                                 Median    89.0000     Variance               166.92051
+                                 Mode     103.0000     Range                   40.00000
+                                                       Interquartile Range     23.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  43.29851    Pr > |t|    <.0001
+                                    Sign           M        20    Pr >= |M|   <.0001
+                                    Signed Rank    S       410    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         105.0
+                                                 99%              105.0
+                                                 95%              104.5
+                                                 90%              103.5
+                                                 75% Q3           101.0
+                                                 50% Median        89.0
+                                                 25% Q1            77.5
+                                                 10%               69.5
+                                                 5%                65.5
+                                                 1%                65.0
+                                                 0% Min            65.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             65       24          103       35
+                                             65       14          104       16
+                                             66        3          104       34
+                                             69       33          105        8
+                                             70        4          105       30
+
+
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026    10
+
+                                           Obs    GENDER    AGE    SBP    DBP
+
+                                             1      F        51    169     89
+                                             2      M        33    168     78
+                                             3      F        72    167     66
+                                             4      F        65    166     70
+                                             5      M        37    165     99
+                                             6      M        42    165    103
+                                             7      F        65    163     84
+                                             8      F        68    160    105
+                                             9      F        70    159     90
+                                            10      M        43    159     91
+                                            11      F        25    158    102
+                                            12      F        59    157    102
+                                            13      F        29    157     74
+                                            14      M        58    154     65
+                                            15      M        49    153     94
+                                            16      F        26    153    104
+                                            17      F        73    152    103
+                                            18      F        33    151     71
+                                            19      F        36    151     76
+                                            20      F        68    150    103
+                                            21      M        28    147     94
+                                            22      M        69    146     99
+                                            23      M        46    145     88
+                                            24      M        27    144     65
+                                            25      F        41    143    100
+                                            26      F        60    140     97
+                                            27      M        55    138    100
+                                            28      F        43    138     74
+                                            29      F        52    135     84
+                                            30      M        70    132    105
+                                            31      F        50    124     79
+                                            32      M        62    121     88
+                                            33      F        43    120     69
+                                            34      F        66    118    104
+                                            35      F        65    113    103
+                                            36      M        35    110     84
+                                            37      M        27    110     89
+                                            38      M        31    109     77
+                                            39      M        46    108     82
+                                            40      M        68    107     88
+
