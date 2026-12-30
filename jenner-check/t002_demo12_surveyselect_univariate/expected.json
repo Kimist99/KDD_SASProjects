@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-30T04:20:17.460402Z",
+  "_captured_run_id": "r_d582cc349b794bd6ac8f0692f033bac0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set WORK.DEMO12 has 40 observations and 4 variables.",
+    "The data set WORK.QUES9 has 17 observations and 4 variables.",
+    "PROCEDURE SURVEYSELECT used",
+    "PROCEDURE UNIVARIATE used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

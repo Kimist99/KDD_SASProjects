@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-30T04:20:17.456922Z",
+  "_captured_run_id": "r_3cd5c4d0aa8d4295b30cbb5ac8f49354",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set WORK.DEMO11 has 12 observations and 4 variables.",
+    "PROCEDURE MEANS used",
+    "PROCEDURE FREQ used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

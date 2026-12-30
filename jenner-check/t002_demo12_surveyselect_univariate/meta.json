@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_demo12_surveyselect_univariate",
+  "source_file": "UnivariateAnalysisCohortRiskHypertension.sas",
+  "source_blob_sha": "778682742b5271b740651ea32b0076bb450bd378",
+  "source_commit": "b22dadddc960c07aefe6c0270c55810f38141698",
+  "notes": "second half: Demo12 import, PROC SURVEYSELECT SRS of 17, PROC UNIVARIATE (CIBASIC, HISTOGRAM); paths redirected to a 40-row sample written by the autoexec"
+}

@@ -1,0 +1,79 @@
+                                                   The Jenner System            04:20 Wednesday, December 30, 2026     1
+
+                                                            viral    housing
+                                           Obs    Gender    Supp     Status
+
+                                             1      F        No      Unstable
+                                             2      M        Yes     Homeless
+                                             3      M        No      Homeless
+                                             4      M        No      Stable
+                                             5      F        Yes     Homeless
+                                             6      F        Yes     Stable
+                                             7      F        No      Homeless
+                                             8      M        No      Stable
+                                             9      M        No      Homeless
+                                            10      M        No      Unstable
+                                            11      M        Yes     Stable
+                                            12      M        No      Homeless
+                                            13      M        No      Unstable
+                                            14      M        No      Homeless
+                                            15      M        No      Unstable
+                                            16      F        No      Unstable
+                                            17      F        No      Unstable
+                                            18      F        Yes     Unstable
+                                            19      M        Yes     Stable
+                                            20      F        No      Homeless
+                                            21      M        Yes     Homeless
+                                            22      F        No      Homeless
+                                            23      F        Yes     Stable
+                                            24      F        Yes     Stable
+                                            25      M        Yes     Homeless
+                                            26      M        No      Homeless
+                                            27      M        Yes     Unstable
+                                            28      M        Yes     Homeless
+                                            29      F        Yes     Homeless
+                                            30      M        No      Stable
+                                            31      M        No      Stable
+                                            32      F        No      Stable
+                                            33      F        Yes     Stable
+                                            34      M        Yes     Stable
+                                            35      M        No      Stable
+                                            36      M        No      Homeless
+                                            37      F        Yes     Unstable
+                                            38      M        No      Homeless
+                                            39      F        Yes     Unstable
+                                            40      F        Yes     Stable
+
+
+                                              VIRAL SUPPRESSION BY GENDER       04:20 Wednesday, December 30, 2026     2
+
+                                                   The FREQ Procedure
+
+                                              Table of viralSupp by Gender
+
+                                          viralSupp     Gender
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |F       |M       |  Total
+                                          ---------+--------+--------+
+                                          No       |      7 |     15 |     22
+                                                   |  17.50 |  37.50 |  55.00
+                                                   |  31.82 |  68.18 |
+                                                   |  41.18 |  65.22 |
+                                          ---------+--------+--------+
+                                          Yes      |     10 |      8 |     18
+                                                   |  25.00 |  20.00 |  45.00
+                                                   |  55.56 |  44.44 |
+                                                   |  58.82 |  34.78 |
+                                          ---------+--------+--------+
+                                          Total          17       23       40
+                                                      42.50    57.50   100.00
+
+
+                                                                   Cumulative    Cumulative
+                             viralSupp    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             No                 22       55.00            22        55.00
+                             Yes                18       45.00            40       100.00
